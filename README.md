@@ -138,7 +138,7 @@ and download the firmware image.
 
 Download the appropriate S12 PRO firmware.
 
-https://openwrt.ai/?target=ramips%2Fmt7621&id=tozed_zlt-s12-pro
+https://dl.openwrt.ai/firmware/ramips-mt7621/tozed_zlt-s12-pro/
 
 https://firmware-selector.openwrt.org/?version=25.12.7
 
